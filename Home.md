@@ -12,7 +12,7 @@
     El objetivo que se pretende es tener un dataset actualizado de las ultimas publicaciones
     por los criterios de búsqueda y de cada uno de las lineas de respuesta acceder al
     dataset en csv para su consulta o descarga.
-## Fichero:
+## Ficheros:
 - webscrapercovid.py -> fichero de ejecución para realizar el web scraping y creación del csv.
 - webscrapercovid.ipynb -> fichero jupyter para la realización de pruebas y validación.
 - gob_dataset -> fichero csv del dataset extraido del web scraping sobre la búsqueda de los parámetros:
